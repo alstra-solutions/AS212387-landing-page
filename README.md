@@ -1,6 +1,6 @@
-# Alstra Research and Education Network
+# Alstra Telecom Services
 
-Static landing page for AS212387.
+Static landing page for Alstra Telecom (AS212387).
 
 ## Cloudflare Pages
 

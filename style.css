@@ -33,22 +33,9 @@ h2 {
   font-size: 1rem;
 }
 
-.eyebrow {
-  margin-bottom: 0.25rem;
-  font-weight: 700;
-}
-
-dl,
-dd {
-  margin: 0;
-}
-
-dl div {
-  margin-bottom: 0.75rem;
-}
-
-dt {
-  font-weight: 700;
+h3 {
+  margin: 1.25rem 0 0.25rem;
+  font-size: 1rem;
 }
 
 footer {

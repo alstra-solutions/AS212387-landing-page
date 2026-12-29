@@ -1,16 +1,38 @@
-const markdown = `# Alstra Research and Education Network
+const markdown = `# Alstra Telecom Services
 
-AS212387 is a network for research and education.
+Reliable internet, networking and telecommunications solutions for homes, businesses and educational institutions.
+
+## About Us
+
+Alstra Telecom Services is an independent Internet Service Provider (ISP) based in Ontario, Canada. We provide connectivity and communication solutions designed to meet the evolving needs of individuals, businesses and educational institutions.
+
+Alstra Telecom is a subsidiary of [Alstra Solutions Ltd.](https://alstra.ca/).
+
+## Our Services
+
+### Residential Internet Services
+
+Reliable internet connectivity for everyday browsing, streaming, working and staying connected.
+
+### Education Internet & Networking
+
+Internet and networking solutions designed to support connected classrooms, educational institutions and digital learning environments.
+
+### Business Tunnel Services
+
+Secure and private network connectivity solutions for businesses with multiple locations and remote operations.
+
+### Business Internet & Networking
+
+Business connectivity and networking solutions designed to support productivity, operations and growth.
+
+### Business Phone Solutions
+
+Flexible business phone solutions that simplify communication and keep your teams connected.
 
 ## Network
 
 - Autonomous System: AS212387
-- Name: Alstra Research and Education Network
-- Location: Toronto, ON, Canada
-
-## Connectivity services
-
-We provide IPv6 connectivity services to residential users and education organizations. Commercial or data-center activities are not permitted. This is a project of [Alstra Solutions Ltd.](https://alstra.ca/).
 
 ## IP geolocation
 
@@ -21,6 +43,8 @@ Our [geofeed (CSV)](https://alstra.org/geofeed.csv) publishes geolocation inform
 For abuse reports, email abuse@alstra.org.
 
 [View AS212387 on BGP.tools](https://bgp.tools/as/212387).
+
+© 2026 Alstra Telecom. All rights reserved. Ontario, Canada.
 `;
 
 const linkHeader = '</.well-known/api-catalog>; rel="api-catalog", </geofeed.csv>; rel="alternate"; type="text/csv"';
