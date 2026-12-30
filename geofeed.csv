@@ -4,11 +4,9 @@
 116.193.158.0/28,CA,CA-ON,Toronto,
 116.193.158.16/28,CA,CA-ON,North York,
 116.193.158.32/28,CA,CA-ON,Whitchurch-Stouffville,
-116.193.158.48/28,CA,CA-NU,Arctic Bay,
-116.193.158.192/28,US,US-NY,New York,
 # IPv6 prefix
 2a0f:b240:a5::/48,CA,CA-ON,Toronto,
-2a14:7581:ffe::/48,CA,CA-NU,Arctic Bay,
+2a14:7581:ffe::/48,CA,CA-ON,Toronto,
 2a14:7581:9733::/48,US,US-VA,Ashburn,
 2a14:7581:9764::/48,CA,CA-ON,Toronto,
-2a14:7581:9786::/48,CN,CN-SH,Shanghai,
+2a14:7581:9786::/48,US,US-VA,Ashburn,
