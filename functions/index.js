@@ -39,8 +39,6 @@ Our [geofeed (CSV)](https://as212387-landing-page.pages.dev/geofeed.csv) publish
 For abuse reports, email abuse@alstra.org.
 
 [View AS212387 on BGP.tools](https://bgp.tools/as/212387).
-
-© 2026 Alstra Telecom. All rights reserved. Ontario, Canada.
 `;
 
 const linkHeader = '</.well-known/api-catalog>; rel="api-catalog", </geofeed.csv>; rel="alternate"; type="text/csv"';
