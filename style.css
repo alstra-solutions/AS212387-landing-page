@@ -122,7 +122,11 @@ footer .brand img{width:119px;height:32px}
 .columns nav a{display:block;padding:7px 0;line-height:18px}
 footer nav a,.base a{color:var(--muted);text-decoration:none}
 footer nav a:hover,.base a:hover{color:#fff;text-decoration:underline}
+.notice{margin-top:48px;color:var(--muted);font-size:13px;line-height:1.6}
+.notice a{color:inherit}
+.notice a:hover{color:#fff}
 .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;margin-top:48px;padding-top:24px;border-top:1px solid #393939;color:var(--muted);font-size:13px}
+.notice+.base{margin-top:24px}
 .base nav{display:flex;flex-wrap:wrap;gap:12px 24px}
 
 @media(max-width:800px){
