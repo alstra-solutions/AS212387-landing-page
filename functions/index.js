@@ -1,6 +1,6 @@
 const markdown = `# Alstra Telecom Services
 
-Specialized networking, IP tunneling and infrastructure services for homelabs, nonprofits and educational institutions.
+Specialized networking, subnet tunneling and infrastructure services for homelabs, nonprofits and educational institutions.
 
 ## About Us
 
@@ -10,9 +10,9 @@ Alstra Telecom is a subsidiary of [Alstra Solutions Ltd.](https://alstra.ca/), a
 
 ## Our Services
 
-### Homelab Networking & IP Tunneling
+### Homelab Networking & Subnet Tunneling
 
-IP tunneling and networking for homelabs, working over the internet connection you already have.
+Subnet tunneling and networking for homelabs, working over the internet connection you already have.
 
 ### Education Networking
 
