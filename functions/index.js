@@ -1,10 +1,10 @@
 const markdown = `# Alstra Telecom Services
 
-Reliable prosumer internet, networking services and customized telecommunications solutions for homelabs, businesses and educational institutions.
+Reliable prosumer internet, networking services and customized telecommunications solutions for homelabs, nonprofits and educational institutions.
 
 ## About Us
 
-Alstra Telecom Services is an independent Internet Service Provider (ISP) based in Ontario, Canada. We provide connectivity and communication solutions designed to meet the evolving needs of individuals, SMBs and educational institutions.
+Alstra Telecom Services is an independent Internet Service Provider (ISP) based in Ontario, Canada. We provide connectivity and communication solutions designed to meet the evolving needs of individuals, nonprofits and educational institutions.
 
 Alstra Telecom is a subsidiary of [Alstra Solutions Ltd.](https://alstra.ca/), a federally registered corporation.
 
@@ -18,13 +18,13 @@ Reliable homelab connectivity solutions for everyday browsing, streaming, workin
 
 Internet and networking solutions designed to support connected classrooms, educational institutions and digital learning environments.
 
-### SMB Networking Services
+### Nonprofit Networking Services
 
-Secure and private network connectivity solutions for businesses with multiple locations and remote operations.
+Secure and private network connectivity solutions for nonprofits with multiple locations and remote operations.
 
-### Business VOIP Solutions
+### Nonprofit VOIP Solutions
 
-Flexible business phone solutions that simplify communication and keep your teams connected.
+Flexible phone solutions for nonprofits that simplify communication and keep your teams connected.
 
 ## Network
 
