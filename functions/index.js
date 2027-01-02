@@ -1,32 +1,28 @@
 const markdown = `# Alstra Telecom Services
 
-Reliable internet, networking and telecommunications solutions for homes, businesses and educational institutions.
+Reliable prosumer internet, networking services and customized telecommunications solutions for homelabs, businesses and educational institutions.
 
 ## About Us
 
-Alstra Telecom Services is an independent Internet Service Provider (ISP) based in Ontario, Canada. We provide connectivity and communication solutions designed to meet the evolving needs of individuals, businesses and educational institutions.
+Alstra Telecom Services is an independent Internet Service Provider (ISP) based in Ontario, Canada. We provide connectivity and communication solutions designed to meet the evolving needs of individuals, SMBs and educational institutions.
 
-Alstra Telecom is a subsidiary of [Alstra Solutions Ltd.](https://alstra.ca/).
+Alstra Telecom is a subsidiary of [Alstra Solutions Ltd.](https://alstra.ca/), a federally registered corporation.
 
 ## Our Services
 
-### Residential Internet Services
+### Residential Prosumer Internet Services
 
-Reliable internet connectivity for everyday browsing, streaming, working and staying connected.
+Reliable homelab connectivity solutions for everyday browsing, streaming, working and staying connected.
 
 ### Education Internet & Networking
 
 Internet and networking solutions designed to support connected classrooms, educational institutions and digital learning environments.
 
-### Business Tunnel Services
+### SMB Networking Services
 
 Secure and private network connectivity solutions for businesses with multiple locations and remote operations.
 
-### Business Internet & Networking
-
-Business connectivity and networking solutions designed to support productivity, operations and growth.
-
-### Business Phone Solutions
+### Business VOIP Solutions
 
 Flexible business phone solutions that simplify communication and keep your teams connected.
 
@@ -36,7 +32,7 @@ Flexible business phone solutions that simplify communication and keep your team
 
 ## IP geolocation
 
-Our [geofeed (CSV)](https://alstra.org/geofeed.csv) publishes geolocation information for our announced IP prefixes. See the [geofeed documentation](https://alstra.org/geofeed.md).
+Our [geofeed (CSV)](https://as212387-landing-page.pages.dev/geofeed.csv) publishes geolocation information for our announced IP prefixes. See the [geofeed documentation](https://alstra.org/geofeed.md).
 
 ## Contact
 
