@@ -32,11 +32,13 @@ Flexible business phone solutions that simplify communication and keep your team
 
 ## IP geolocation
 
-Our [geofeed (CSV)](https://as212387-landing-page.pages.dev/geofeed.csv) publishes geolocation information for our announced IP prefixes. See the [geofeed documentation](https://alstra.org/geofeed.md).
+Our [geofeed (CSV)](https://alstra.org/geofeed.csv) publishes geolocation information for our announced IP prefixes. See the [geofeed documentation](https://alstra.org/geofeed.md).
 
 ## Contact
 
-For abuse reports, email abuse@alstra.org.
+For abuse reports, email [abuse@alstra.org](mailto:abuse@alstra.org).
+
+For everything else, email [noc@alstra.org](mailto:noc@alstra.org) or call +1 (647) 931-8881, Monday to Friday, 10 am to 5 pm Eastern Time.
 
 [View AS212387 on BGP.tools](https://bgp.tools/as/212387).
 `;
