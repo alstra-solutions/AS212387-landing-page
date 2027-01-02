@@ -1,32 +1,28 @@
 const markdown = `# Alstra Telecom Services
 
-Reliable internet, networking and telecommunications solutions for homes, businesses and educational institutions.
+Reliable prosumer internet, networking services and customized telecommunications solutions for homelabs, businesses and educational institutions.
 
 ## About Us
 
-Alstra Telecom Services is an independent Internet Service Provider (ISP) based in Ontario, Canada. We provide connectivity and communication solutions designed to meet the evolving needs of individuals, businesses and educational institutions.
+Alstra Telecom Services is an independent Internet Service Provider (ISP) based in Ontario, Canada. We provide connectivity and communication solutions designed to meet the evolving needs of individuals, SMBs and educational institutions.
 
-Alstra Telecom is a subsidiary of [Alstra Solutions Ltd.](https://alstra.ca/).
+Alstra Telecom is a subsidiary of [Alstra Solutions Ltd.](https://alstra.ca/), a federally registered corporation.
 
 ## Our Services
 
-### Residential Internet Services
+### Residential Prosumer Internet Services
 
-Reliable internet connectivity for everyday browsing, streaming, working and staying connected.
+Reliable homelab connectivity solutions for everyday browsing, streaming, working and staying connected.
 
 ### Education Internet & Networking
 
 Internet and networking solutions designed to support connected classrooms, educational institutions and digital learning environments.
 
-### Business Tunnel Services
+### SMB Networking Services
 
 Secure and private network connectivity solutions for businesses with multiple locations and remote operations.
 
-### Business Internet & Networking
-
-Business connectivity and networking solutions designed to support productivity, operations and growth.
-
-### Business Phone Solutions
+### Business VOIP Solutions
 
 Flexible business phone solutions that simplify communication and keep your teams connected.
 
@@ -40,11 +36,11 @@ Our [geofeed (CSV)](https://alstra.org/geofeed.csv) publishes geolocation inform
 
 ## Contact
 
-For abuse reports, email abuse@alstra.org.
+For abuse reports, email [abuse@alstra.org](mailto:abuse@alstra.org).
+
+For everything else, email [noc@alstra.org](mailto:noc@alstra.org) or call +1 (647) 931-8881, Monday to Friday, 10 am to 5 pm Eastern Time.
 
 [View AS212387 on BGP.tools](https://bgp.tools/as/212387).
-
-© 2026 Alstra Telecom. All rights reserved. Ontario, Canada.
 `;
 
 const linkHeader = '</.well-known/api-catalog>; rel="api-catalog", </geofeed.csv>; rel="alternate"; type="text/csv"';
